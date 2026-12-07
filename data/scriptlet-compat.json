@@ -1,26 +1,26 @@
 {
  "summary": {
-  "total": 10354,
-  "supported": 9699,
-  "partial": 32,
-  "unsupported": 623
+  "total": 10373,
+  "supported": 9721,
+  "partial": 20,
+  "unsupported": 632
  },
  "byList": {
   "ads": {
-   "total": 9914,
-   "supported": 9352,
-   "partial": 29,
-   "unsupported": 533
+   "total": 9915,
+   "supported": 9357,
+   "partial": 17,
+   "unsupported": 541
   },
   "privacy": {
-   "total": 358,
-   "supported": 278,
+   "total": 377,
+   "supported": 296,
    "partial": 1,
-   "unsupported": 79
+   "unsupported": 80
   },
   "security": {
-   "total": 24,
-   "supported": 20,
+   "total": 23,
+   "supported": 19,
    "partial": 0,
    "unsupported": 4
   },
